@@ -1,0 +1,17 @@
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.exe
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.deps.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.runtimeconfig.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.runtimeconfig.dev.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\bin\Debug\net10.0\MachineMonitor.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.AssemblyInfoInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.AssemblyInfo.cs
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.csproj.CoreCompileInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.sourcelink.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\refint\MachineMonitor.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineMonitor.genruntimeconfig.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\ref\MachineMonitor.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\MachineMonitor\obj\Debug\net10.0\MachineM.8F738579.Up2Date

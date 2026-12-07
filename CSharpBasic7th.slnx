@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="CSharpBasic7th/CSharpBasic7th.csproj" />
+  <Project Path="MachineMonitor/MachineMonitor.csproj" />
+  <Project Path="Variables/Variables.csproj" />
 </Solution>

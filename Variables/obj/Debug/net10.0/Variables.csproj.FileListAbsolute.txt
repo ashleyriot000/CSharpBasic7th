@@ -1,0 +1,17 @@
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.exe
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.deps.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.runtimeconfig.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.runtimeconfig.dev.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\bin\Debug\net10.0\Variables.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.AssemblyInfoInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.AssemblyInfo.cs
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.csproj.CoreCompileInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.sourcelink.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\refint\Variables.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.genruntimeconfig.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\ref\Variables.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Variables\obj\Debug\net10.0\Variables.csproj.Up2Date
