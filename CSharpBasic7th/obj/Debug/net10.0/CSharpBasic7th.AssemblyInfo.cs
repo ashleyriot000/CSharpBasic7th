@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharpBasic7th")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4cc26ea050fcfbef30e067b7da6849c1ce221b15")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+995af9164ed33d8b39a753ea82aabf48f847fd10")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharpBasic7th")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharpBasic7th")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

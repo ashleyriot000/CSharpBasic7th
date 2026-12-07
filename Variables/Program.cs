@@ -56,9 +56,6 @@
             Console.WriteLine(iA > iB && iA > iC);
             Console.WriteLine(iA > iB || iA > iC);
             Console.WriteLine(!(iA > iB));
-
-
-
         }
     }
 }
