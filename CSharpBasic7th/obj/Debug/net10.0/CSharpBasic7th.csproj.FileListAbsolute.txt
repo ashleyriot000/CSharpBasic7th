@@ -1,0 +1,16 @@
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.exe
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.deps.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.runtimeconfig.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.runtimeconfig.dev.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\bin\Debug\net10.0\CSharpBasic7th.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.AssemblyInfoInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.AssemblyInfo.cs
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.csproj.CoreCompileInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\refint\CSharpBasic7th.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBasic7th.genruntimeconfig.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\ref\CSharpBasic7th.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\CSharpBasic7th\obj\Debug\net10.0\CSharpBa.FFDF59D0.Up2Date
