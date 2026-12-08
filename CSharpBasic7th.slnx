@@ -1,6 +1,9 @@
 <Solution>
   <Project Path="Condition/Condition.csproj" />
   <Project Path="CSharpBasic7th/CSharpBasic7th.csproj" />
+  <Project Path="Iterator/Iterator.csproj" Id="0d5bf375-2646-4e72-98b8-7afb48e7439a" />
   <Project Path="MachineMonitor/MachineMonitor.csproj" />
+  <Project Path="Method/Method.csproj" Id="0fa488b4-53ef-4bde-b64e-6ca3ed2d5584" />
+  <Project Path="RCS/RCS.csproj" Id="5cbe3550-e527-4124-9eee-3c73e1f626d8" />
   <Project Path="Variables/Variables.csproj" />
 </Solution>

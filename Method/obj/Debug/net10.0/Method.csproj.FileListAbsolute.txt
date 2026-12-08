@@ -1,0 +1,17 @@
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.exe
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.deps.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.runtimeconfig.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.runtimeconfig.dev.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\bin\Debug\net10.0\Method.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.AssemblyInfoInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.AssemblyInfo.cs
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.csproj.CoreCompileInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.sourcelink.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\refint\Method.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.genruntimeconfig.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\ref\Method.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Method\obj\Debug\net10.0\Method.csproj.Up2Date
