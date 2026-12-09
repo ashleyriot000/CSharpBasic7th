@@ -3,32 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5CBE3550-E527-4124-9EEE-3C73E1F626D8}|RCS\\RCS.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\rcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CBE3550-E527-4124-9EEE-3C73E1F626D8}|RCS\\RCS.csproj|solutionrelative:rcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\class\\icontrolable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|solutionrelative:class\\icontrolable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{27C14354-6273-DC14-0B7B-D8CCFD76E2DF}|MachineMonitor\\MachineMonitor.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\machinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{27C14354-6273-DC14-0B7B-D8CCFD76E2DF}|MachineMonitor\\MachineMonitor.csproj|solutionrelative:machinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\class\\machineparent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|solutionrelative:class\\machineparent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA488B4-53EF-4BDE-B64E-6CA3ED2D5584}|Method\\Method.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA488B4-53EF-4BDE-B64E-6CA3ED2D5584}|Method\\Method.csproj|solutionrelative:method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6731945D-FB4D-46F1-BF47-DF2E8E4C34F1}|Class\\Class.csproj|solutionrelative:class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D5BF375-2646-4E72-98B8-7AFB48E7439A}|Iterator\\Iterator.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\iterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D5BF375-2646-4E72-98B8-7AFB48E7439A}|Iterator\\Iterator.csproj|solutionrelative:iterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFE77B4A-90AD-837B-6643-6CC59459C6A2}|Condition\\Condition.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFE77B4A-90AD-837B-6643-6CC59459C6A2}|Condition\\Condition.csproj|solutionrelative:condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{73A37665-115A-6C9C-33EA-44C594002D0C}|Variables\\Variables.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\variables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73A37665-115A-6C9C-33EA-44C594002D0C}|Variables\\Variables.csproj|solutionrelative:variables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{500B21BF-E2DE-2FCE-50C0-479A049CBF4D}|CSharpBasic7th\\CSharpBasic7th.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\csharpbasic7th\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{500B21BF-E2DE-2FCE-50C0-479A049CBF4D}|CSharpBasic7th\\CSharpBasic7th.csproj|solutionrelative:csharpbasic7th\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3273535A-FB62-4805-9BD6-834DD47AEB8F}|Structure\\Structure.csproj|c:\\users\\ezen-t\\desktop\\lecture7th\\csharpbasic7th\\structure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3273535A-FB62-4805-9BD6-834DD47AEB8F}|Structure\\Structure.csproj|solutionrelative:structure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,34 +26,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\MachineMonitor\\Program.cs",
-              "RelativeDocumentMoniker": "MachineMonitor\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\MachineMonitor\\Program.cs",
-              "RelativeToolTip": "MachineMonitor\\Program.cs",
-              "ViewState": "AgIAAG4AAAAAAAAAAAAowIEAAAAQAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "IControlable.cs",
+              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\IControlable.cs",
+              "RelativeDocumentMoniker": "Class\\IControlable.cs",
+              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\IControlable.cs",
+              "RelativeToolTip": "Class\\IControlable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T05:53:14.034Z",
-              "IsPinned": true,
+              "WhenOpened": "2026-12-09T05:46:46.641Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\RCS\\Program.cs",
-              "RelativeDocumentMoniker": "RCS\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\RCS\\Program.cs",
-              "RelativeToolTip": "RCS\\Program.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAAAEAAAABHAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "MachineParent.cs",
+              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\MachineParent.cs",
+              "RelativeDocumentMoniker": "Class\\MachineParent.cs",
+              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\MachineParent.cs",
+              "RelativeToolTip": "Class\\MachineParent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T07:35:30.728Z",
+              "WhenOpened": "2026-12-09T05:08:00.819Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -73,13 +60,13 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Method\\Program.cs",
-              "RelativeDocumentMoniker": "Method\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Method\\Program.cs",
-              "RelativeToolTip": "Method\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAiwFoAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\Program.cs",
+              "RelativeDocumentMoniker": "Class\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Class\\Program.cs",
+              "RelativeToolTip": "Class\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T06:40:06.925Z",
+              "WhenOpened": "2026-12-09T05:07:25.26Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -87,55 +74,13 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Iterator\\Program.cs",
-              "RelativeDocumentMoniker": "Iterator\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Iterator\\Program.cs",
-              "RelativeToolTip": "Iterator\\Program.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Structure\\Program.cs",
+              "RelativeDocumentMoniker": "Structure\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Structure\\Program.cs",
+              "RelativeToolTip": "Structure\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T01:28:42.349Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Condition\\Program.cs",
-              "RelativeDocumentMoniker": "Condition\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Condition\\Program.cs",
-              "RelativeToolTip": "Condition\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:34:47.685Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Variables\\Program.cs",
-              "RelativeDocumentMoniker": "Variables\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\Variables\\Program.cs",
-              "RelativeToolTip": "Variables\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T06:33:28.856Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\CSharpBasic7th\\Program.cs",
-              "RelativeDocumentMoniker": "CSharpBasic7th\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen-T\\Desktop\\Lecture7th\\CSharpBasic7th\\CSharpBasic7th\\Program.cs",
-              "RelativeToolTip": "CSharpBasic7th\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T04:42:13.858Z",
+              "WhenOpened": "2026-12-09T01:29:49.594Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

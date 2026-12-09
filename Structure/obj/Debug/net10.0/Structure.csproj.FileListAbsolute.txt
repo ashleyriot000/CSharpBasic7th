@@ -1,0 +1,17 @@
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.exe
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.deps.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.runtimeconfig.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.runtimeconfig.dev.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\bin\Debug\net10.0\Structure.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.AssemblyInfoInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.AssemblyInfo.cs
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.csproj.CoreCompileInputs.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.sourcelink.json
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\refint\Structure.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.pdb
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.genruntimeconfig.cache
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\ref\Structure.dll
+C:\Users\ezen-T\Desktop\Lecture7th\CSharpBasic7th\Structure\obj\Debug\net10.0\Structure.csproj.Up2Date
